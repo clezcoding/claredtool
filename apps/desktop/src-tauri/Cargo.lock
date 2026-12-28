@@ -6517,9 +6517,9 @@ dependencies = [
 
 [[package]]
 name = "tauri-plugin-sharekit"
-version = "0.4.0-rc.8"
+version = "0.4.0-rc.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c1a89a463a6eb1a098a250a89c95578d3d2797165c7f2d4ad84294f632f6f703"
+checksum = "238360adbb32fa34ecdb471ae6703b5947cf8756f39b1b9b15e2dcca69da392c"
 dependencies = [
  "log",
  "objc2 0.6.4",
@@ -6757,7 +6757,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.4",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
